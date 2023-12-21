@@ -72,5 +72,3 @@ Exports the current page configuration as a JSON file.
 - **.FileDownloadButton, .FileUploadButton:** Styles the export and import buttons.
 
 - **.dropped-components-container:** Styles the container for dropped components, making it a flex container with minimum height and padding.
-
-Feel free to use and modify this documentation as needed. If you have any specific questions or if there's anything else you'd like to include, let me know!
