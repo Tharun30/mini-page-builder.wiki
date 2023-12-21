@@ -1,5 +1,3 @@
-# Page Component
-
 The `Page` component is the main component responsible for rendering the page where users can interact with and customize their page layout. It allows users to drag and drop components, edit their properties, and perform import/export operations.
 
 ## State
