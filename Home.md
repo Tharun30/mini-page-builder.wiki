@@ -26,9 +26,8 @@ Mini Page Builder is a web application designed to provide a simple drag-and-dro
 3.  Form Interaction: Users can edit properties like text, font size, font weight, and position within the Form.
 4.  Saving Changes: Clicking the "Save Changes" button in the Form updates the properties of the selected component on the Page.
 5.  Additional Features:
-
--   Users can import and export page configurations as JSON files.
--   Local storage saves the dropped components' positions for future sessions.
+    -   Users can import and export page configurations as JSON files.
+    -   Local storage saves the dropped components' positions for future sessions.
 
 ## Technical Insights:
 
