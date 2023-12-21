@@ -61,12 +61,3 @@ Opens a file input dialog for importing a JSON file containing page configuratio
 
 Exports the current page configuration as a JSON file.
 
-## Styling
-
-- **.Page:** Styles the main container for the page, making it a flex container with a vertical column layout.
-
-- **button:** Styles the button elements to have no background or border.
-
-- **.FileDownloadButton, .FileUploadButton:** Styles the export and import buttons.
-
-- **.dropped-components-container:** Styles the container for dropped components, making it a flex container with minimum height and padding.
