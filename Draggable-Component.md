@@ -7,6 +7,20 @@ Features
 
 -   Drag and Drop: Users can drag and drop the `DraggableItem` onto the main page.
 
+# Functions
+
+The `DraggableItem` component consists of functions that handle the drag-and-drop functionality of the draggable block.
+
+## Functions
+
+### `handleDragStart(event: DragEvent)`
+
+This function is called when the drag operation starts. It sets the data to be transferred during the drag and specifies the allowed effects.
+
+- **Parameters:**
+  - `event`: A `DragEvent` object representing the drag-and-drop operation.
+
+
 Props
 -----
 
