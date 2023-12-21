@@ -1,5 +1,3 @@
-# DraggableItem Component
-
 The `DraggableItem` component represents a draggable block in the sidebar. Each block contains an icon for dragging and a label to identify its type.
 
 Features
