@@ -1,5 +1,3 @@
-# SideBar Component
-
 The `SideBar` component is responsible for rendering a sidebar that contains draggable items, representing different blocks that users can add to the main page.
 
 Features
