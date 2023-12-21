@@ -1,5 +1,3 @@
-# FormComponent
-
 The `FormComponent` is responsible for rendering a form that allows users to edit the properties of a selected component on the page.
 
 ## Props
