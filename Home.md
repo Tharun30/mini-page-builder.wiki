@@ -19,7 +19,7 @@ The application is built using React components, organized into several key part
 -   DraggableItem: Individual draggable elements in the SideBar, with labels indicating their types.
 -   Form: A modal form used to edit properties of selected components on the Page.
 
-## User Flow:
+## Features:
 
 1.  Dragging and Dropping Components: Users drag components from the SideBar and drop them onto the Page to build their desired layout.
 2.  Component Editing: Clicking on a placed component selects it and displays the Form popup.
