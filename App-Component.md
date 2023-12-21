@@ -1,5 +1,3 @@
-# App Component
-
 The App component is the main entry point of the Mini Page Builder application. It is responsible for rendering the main layout of the application, which consists of the `Page` component and the `SideBar` component.
 
 The `App` component consists of two child components:
